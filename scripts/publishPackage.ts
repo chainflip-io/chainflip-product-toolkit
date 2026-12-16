@@ -119,7 +119,9 @@ const openVersionPR = async () => {
   const message = `chore(${args.package}): release ${packageJson.name}/v${newVersion}${tagSuffix}`;
   const newBranch = `chore/release-${args.package}-${newVersion}`;
   await execCommand(`git switch -c ${newBranch}`);
-  await execCommand(`pnpm --filter ${packageJson.name} exec pnpm version ${newVersion}`);
+  await execCommand(
+    `pnpm --filter ${packageJson.name} exec pnpm version ${newVersion} --no-git-tag-version`,
+  );
   await execCommand(`git add ${packageJsonPath}`);
   await execCommand(`git commit -m "${message}" --no-verify`);
   await execCommand(`git push origin ${newBranch}`);
