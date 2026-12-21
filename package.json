@@ -34,7 +34,7 @@
     "tsdown": "^0.22.14",
     "tsx": "^4.23.13",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.70.0",
+    "typescript-eslint": "^8.74.0",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "4.1.12",
     "yargs": "^18.1.0"
