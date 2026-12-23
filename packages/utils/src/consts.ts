@@ -317,6 +317,7 @@ export const brokerAliasMap: AccountAliasMap = {
     twitter: null,
   },
   cFMDwBJmeivhWdYp6wSjDUdzqDV64A4efceRYHyHWTPHfQUZX: { name: 'Xverse', twitter: '@xverse' },
+  cFMu4ZZUmkQTWmK56eXY2nUqjgUayEpvoQoi4dbhvsb6Einod: { name: 'Warphole', twitter: '@warpholeio' },
 } as const;
 
 export const lpAliasMap: AccountAliasMap = {
