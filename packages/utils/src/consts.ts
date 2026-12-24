@@ -308,6 +308,7 @@ export const brokerAliasMap: AccountAliasMap = {
     twitter: '@vultisig',
   },
   cFKxx2SdSkCyVrVtisXmYkvzz1XqHKnBJ9ko6oSn4mYw3T7pn: { name: 'WAGMI', twitter: '@wagmidotglobal' },
+  cFN3jekww8jxB4FZSPuVaT9K6ia2osL97wmMmHvavQMEhm8gg: { name: 'Wagyu', twitter: null },
   cFPGQVB86HRbJwHneuKF7RPvD8Lq4soQLHjw82WCB4y9as9TP: {
     name: 'WinBit32.com',
     twitter: '@WinBit32',
