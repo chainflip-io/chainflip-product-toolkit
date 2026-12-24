@@ -1986,6 +1986,46 @@ export const cfOraclePrice: z.input<typeof cfOraclePrices> = [
     quote_asset: 'Usd',
     price_status: 'MaybeStale',
   },
+  {
+    price: '0x3e800000000000000000000000000000000',
+    updated_at_oracle_timestamp: 1754318883,
+    updated_at_statechain_block: 43871,
+    base_asset: 'Wbtc',
+    quote_asset: 'Usd',
+    price_status: 'UpToDate',
+  },
+  {
+    price: '0x3e800000000000000000000000000000000',
+    updated_at_oracle_timestamp: 1754318883,
+    updated_at_statechain_block: 43871,
+    base_asset: 'Cbbtc',
+    quote_asset: 'Usd',
+    price_status: 'UpToDate',
+  },
+  {
+    price: '0xd1b71758e219652bd3c36113404ea',
+    updated_at_oracle_timestamp: 1754318883,
+    updated_at_statechain_block: 43871,
+    base_asset: 'Dot',
+    quote_asset: 'Usd',
+    price_status: 'UpToDate',
+  },
+  {
+    price: '0x40000000000000000000000000000000',
+    updated_at_oracle_timestamp: 1754318883,
+    updated_at_statechain_block: 43871,
+    base_asset: 'Trx',
+    quote_asset: 'Usd',
+    price_status: 'UpToDate',
+  },
+  {
+    price: '0x36f9bfb3af7b756fad5cd1039',
+    updated_at_oracle_timestamp: 1754318883,
+    updated_at_statechain_block: 43871,
+    base_asset: 'Bnb',
+    quote_asset: 'Usd',
+    price_status: 'UpToDate',
+  },
 ];
 
 export const lendingPools: z.input<typeof cfLendingPools> = [
