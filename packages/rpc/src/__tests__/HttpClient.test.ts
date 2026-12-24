@@ -1217,6 +1217,46 @@ describe(HttpClient, () => {
             "updated_at_oracle_timestamp": 1752662431,
             "updated_at_statechain_block": 9,
           },
+          {
+            "base_asset": "Wbtc",
+            "price": 340282366920938463463374607431768211456000n,
+            "price_status": "UpToDate",
+            "quote_asset": "Usd",
+            "updated_at_oracle_timestamp": 1754318883,
+            "updated_at_statechain_block": 43871,
+          },
+          {
+            "base_asset": "Cbbtc",
+            "price": 340282366920938463463374607431768211456000n,
+            "price_status": "UpToDate",
+            "quote_asset": "Usd",
+            "updated_at_oracle_timestamp": 1754318883,
+            "updated_at_statechain_block": 43871,
+          },
+          {
+            "base_asset": "Dot",
+            "price": 68056473384187692692674921486353642n,
+            "price_status": "UpToDate",
+            "quote_asset": "Usd",
+            "updated_at_oracle_timestamp": 1754318883,
+            "updated_at_statechain_block": 43871,
+          },
+          {
+            "base_asset": "Trx",
+            "price": 85070591730234615865843651857942052864n,
+            "price_status": "UpToDate",
+            "quote_asset": "Usd",
+            "updated_at_oracle_timestamp": 1754318883,
+            "updated_at_statechain_block": 43871,
+          },
+          {
+            "base_asset": "Bnb",
+            "price": 272225893536750770770699685945n,
+            "price_status": "UpToDate",
+            "quote_asset": "Usd",
+            "updated_at_oracle_timestamp": 1754318883,
+            "updated_at_statechain_block": 43871,
+          },
         ]
       `);
     });
