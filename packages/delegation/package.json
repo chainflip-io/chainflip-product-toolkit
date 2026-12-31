@@ -14,7 +14,7 @@
     "test": "vitest"
   },
   "dependencies": {
-    "@chainflip/utils": "2.3.3",
+    "@chainflip/utils": "2.3.11",
     "scale-ts": "^1.6.1",
     "viem": "^2.58.8"
   },

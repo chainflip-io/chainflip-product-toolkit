@@ -3227,7 +3227,18 @@ describe('parsers', () => {
   describe('cfOraclePrices', () => {
     it('parses the cfOraclePrices response', () => {
       const result = cfOraclePrices.parse(cfOraclePrice);
-      expect(result.length).toEqual(5);
+      expect(result.map((price) => price.base_asset)).toEqual([
+        'Btc',
+        'Eth',
+        'Sol',
+        'Usdc',
+        'Usdt',
+        'Wbtc',
+        'Cbbtc',
+        'Dot',
+        'Trx',
+        'Bnb',
+      ]);
     });
   });
 

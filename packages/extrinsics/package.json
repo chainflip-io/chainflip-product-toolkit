@@ -14,7 +14,7 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "@chainflip/utils": "2.3.3",
+    "@chainflip/utils": "2.3.11",
     "@polkadot/types": "^16.5.6"
   },
   "files": [
