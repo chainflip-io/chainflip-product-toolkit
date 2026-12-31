@@ -49,6 +49,11 @@ export const priceAssets = [
   'Usdt',
   'Usd',
   'Fine', // not used
+  'Wbtc',
+  'Cbbtc',
+  'Dot',
+  'Trx',
+  'Bnb',
 ] as const;
 export type PriceAsset = (typeof priceAssets)[number];
 
@@ -481,6 +486,8 @@ export function getInternalAssets(
   };
 }
 
+// TODO(2.4): map `Wbtc`, `Cbbtc`, `HubDot`, `Trx` and `Bnb` to their price assets once mainnet is on
+// 2.4. older runtimes reject live price protection for these assets
 export const chainflipAssetToPriceAssetMap: Record<
   ChainflipAsset,
   Exclude<PriceAsset, 'Usd'> | null
