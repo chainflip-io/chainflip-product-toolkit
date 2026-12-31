@@ -486,8 +486,6 @@ export function getInternalAssets(
   };
 }
 
-// TODO(2.4): map `Wbtc`, `Cbbtc`, `HubDot`, `Trx` and `Bnb` to their price assets once mainnet is on
-// 2.4. older runtimes reject live price protection for these assets
 export const chainflipAssetToPriceAssetMap: Record<
   ChainflipAsset,
   Exclude<PriceAsset, 'Usd'> | null
@@ -505,12 +503,12 @@ export const chainflipAssetToPriceAssetMap: Record<
   Usdt: 'Usdt',
   HubUsdt: 'Usdt',
   Flip: null,
-  HubDot: null,
-  Wbtc: null,
-  Cbbtc: null,
-  Trx: null,
+  HubDot: 'Dot',
+  Wbtc: 'Wbtc',
+  Cbbtc: 'Cbbtc',
+  Trx: 'Trx',
   TrxUsdt: 'Usdt',
-  Bnb: null,
+  Bnb: 'Bnb',
   BscUsdt: null,
 };
 
