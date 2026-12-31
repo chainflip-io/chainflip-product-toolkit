@@ -245,8 +245,8 @@ importers:
   packages/bitcoin:
     dependencies:
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       bignumber.js:
         specifier: ^11.1.5
         version: 11.1.5
@@ -266,8 +266,8 @@ importers:
         specifier: 2.3.4
         version: 2.3.4
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       '@polkadot/types':
         specifier: ^16.5.6
         version: 16.5.6
@@ -281,8 +281,8 @@ importers:
   packages/delegation:
     dependencies:
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       scale-ts:
         specifier: ^1.6.1
         version: 1.6.1
@@ -311,8 +311,8 @@ importers:
   packages/extrinsics:
     devDependencies:
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       '@polkadot/types':
         specifier: ^16.5.6
         version: 16.5.6
@@ -323,8 +323,8 @@ importers:
         specifier: 2.3.4
         version: 2.3.4
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -339,8 +339,8 @@ importers:
   packages/redis:
     dependencies:
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       bignumber.js:
         specifier: ^11.1.5
         version: 11.1.5
@@ -354,8 +354,8 @@ importers:
   packages/rpc:
     dependencies:
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -373,8 +373,8 @@ importers:
   packages/scale:
     dependencies:
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       scale-ts:
         specifier: ^1.6.1
         version: 1.6.1
@@ -389,8 +389,8 @@ importers:
         specifier: 2.3.1
         version: 2.3.1
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       '@coral-xyz/anchor':
         specifier: ^0.32.1
         version: 0.32.1(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)
@@ -414,8 +414,8 @@ importers:
   packages/testing:
     dependencies:
       '@chainflip/utils':
-        specifier: 2.3.3
-        version: 2.3.3
+        specifier: 2.3.11
+        version: 2.3.11
       vitest:
         specifier: 4.1.12
         version: 4.1.12(@types/node@26.6.11)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(vite@7.3.8(@types/node@26.6.11)(tsx@4.23.13)(yaml@2.9.1))
@@ -474,6 +474,9 @@ packages:
 
   '@chainflip/scale@2.3.1':
     resolution: {integrity: sha512-n9cLSfWCbzFlc9boXISn7fXjL60AVRG700h7rnANxdcIFdE6M2hCK5qCoMM6yMriY/1yUeVzp4tc8MUzNVyYUg==}
+
+  '@chainflip/utils@2.3.11':
+    resolution: {integrity: sha512-gPxDVDT2SofulwNqXaedaBBULJeQLHqsU7SPTjfF85h+eyre52QRO7RP06Bvtnow1F2IMzok6Ie8R4xoJZDDlw==}
 
   '@chainflip/utils@2.3.3':
     resolution: {integrity: sha512-Syz0In/6b3CTni/8UHcFI5vtx7+PJinvRo30/BuhW+PeVmk4JT9exrhG4zqhVGYbihuhbwU0v8TSy14l4gMR8g==}
@@ -3326,6 +3329,13 @@ snapshots:
     dependencies:
       '@chainflip/utils': 2.3.3
       scale-ts: 1.6.1
+
+  '@chainflip/utils@2.3.11':
+    dependencies:
+      '@date-fns/utc': 2.1.1
+      '@noble/hashes': 2.4.0
+      bignumber.js: 11.1.5
+      date-fns: 4.4.0
 
   '@chainflip/utils@2.3.3':
     dependencies:

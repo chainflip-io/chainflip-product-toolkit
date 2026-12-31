@@ -35,7 +35,7 @@
     }
   },
   "dependencies": {
-    "@chainflip/utils": "2.3.3",
+    "@chainflip/utils": "2.3.11",
     "bignumber.js": "^11.1.5",
     "bitcoinjs-lib": "7.0.5",
     "scale-ts": "^1.6.1",
